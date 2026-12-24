@@ -1,1 +1,1 @@
-Here is the doc for 182 [text](www.google.com)
+Thee valves are located on the right side of the house next to the kitchen, outside. There are filters in the same enclosure. 
